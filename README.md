@@ -26,5 +26,3 @@ Because it is a single static file, it can be published with GitHub Pages (Setti
 - GitHub: [@Norasco25](https://github.com/Norasco25)
 - LinkedIn: [linkedin.com/in/norasco-twizeyimana-62587238a](https://www.linkedin.com/in/norasco-twizeyimana-62587238a/)
 - Email: twizeyimanan@berea.edu
-
-Built with AI assistance, as disclosed on the site.
